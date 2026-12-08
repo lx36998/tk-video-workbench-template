@@ -1,0 +1,4 @@
+interface:
+  display_name: "TK 受众画像与底层消费科学引擎 v2.0"
+  short_description: "CEP触发×5标准角色×5A阶段×JTBD四力×P0-P2/L1-L4双模式消费洞察引擎"
+  default_prompt: "请使用 tk-voc-consumer-insight（v2.0）分析我提供的资料：严格不脑补性别年龄与旧习惯，仅用5标准交易角色，输出 6列受众画像（CEP+5A+实证特征+旧替代）+ 5列JTBD四力优先级VOC（含[But混合评]与P0-P2）+ 4列L1-L4底层消费洞察（全双语引文【[N赞]:EN;ZH】），并通过 validate_voc_output.py 强校验。"

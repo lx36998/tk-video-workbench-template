@@ -1,0 +1,195 @@
+{
+  "id": "tk_bitable_04_tasks",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.34",
+  "name": "04 仿写内容统计表",
+  "description": "实时读写飞书多维表格《04 仿写内容统计表》（20列精简结构：17列对齐看板主视图 + 3列隐藏支撑字段）",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "YOUR_FEISHU_BASE_TOKEN",
+    "tableID": "tbluHrCdBQMuHbt8",
+    "fields": [
+      {
+        "id": "fldZK3SKNZ",
+        "name": "任务编号与成片名称",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldYdqmxou",
+        "name": "实际发布日期",
+        "readable": true,
+        "writeable": true,
+        "type": 5,
+        "bizType": "DateTime"
+      },
+      {
+        "id": "fldGJ2vwjC",
+        "name": "仿拍视频标题",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldWN3XHfl",
+        "name": "对应仿写脚本",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "flduTPEMd9",
+        "name": "对标原爆款",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldITLfm9I",
+        "name": "产品品类",
+        "readable": true,
+        "writeable": true,
+        "type": 3,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "赤足鞋",
+          "厨师鞋",
+          "勃肯鞋",
+          "冬季雪地靴",
+          "夏季拖鞋",
+          "人字拖",
+          "其他/跨品类"
+        ]
+      },
+      {
+        "id": "fldJJ18KTs",
+        "name": "产品款(SPU)",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld9rwIIPJ",
+        "name": "发布账号",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldhnYyP7p",
+        "name": "封面截图",
+        "readable": true,
+        "writeable": false,
+        "type": 17,
+        "bizType": "Attachment"
+      },
+      {
+        "id": "fldP1U2Dj7",
+        "name": "文件夹命名",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld6gfquYl",
+        "name": "视频ID",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldKegMYzy",
+        "name": "新视频链接",
+        "readable": true,
+        "writeable": true,
+        "type": 15,
+        "bizType": "Url"
+      },
+      {
+        "id": "fldMy5DPnF",
+        "name": "作者",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld3CAorRz",
+        "name": "第2天互动率(%)",
+        "readable": true,
+        "writeable": true,
+        "type": 2,
+        "bizType": "Number"
+      },
+      {
+        "id": "fldx7WnT2V",
+        "name": "新视频播放量",
+        "readable": true,
+        "writeable": true,
+        "type": 2,
+        "bizType": "Number"
+      },
+      {
+        "id": "fldc1T2xK1",
+        "name": "CTR(%)",
+        "readable": true,
+        "writeable": true,
+        "type": 2,
+        "bizType": "Number"
+      },
+      {
+        "id": "fldmNI4tw0",
+        "name": "转化率(CtoR)(%)",
+        "readable": true,
+        "writeable": true,
+        "type": 2,
+        "bizType": "Number"
+      },
+      {
+        "id": "fldKQ5pfAs",
+        "name": "封面图链接",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldVeX6uZm",
+        "name": "拍摄与数据复盘结论",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldvFvGkGi",
+        "name": "制作状态",
+        "readable": true,
+        "writeable": true,
+        "type": 3,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "⚪待领单",
+          "🔵拍摄中",
+          "🟣剪辑中",
+          "🟡待审核/修改",
+          "🟢已发布",
+          "🔴已作废"
+        ]
+      }
+    ]
+  },
+  "createdAt": 1795849642108,
+  "updatedAt": 1796289600000,
+  "createdBy": 7554577860947132420
+}

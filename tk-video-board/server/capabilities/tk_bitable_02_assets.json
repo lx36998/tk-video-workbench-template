@@ -1,0 +1,136 @@
+{
+  "id": "tk_bitable_02_assets",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.34",
+  "name": "02 爆点元素资产库",
+  "description": "实时读取飞书多维表格《02 爆点元素资产库》数据",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "YOUR_FEISHU_BASE_TOKEN",
+    "tableID": "tblepf7isHVDgIUW",
+    "fields": [
+      {
+        "id": "fldBl0hE0N",
+        "name": "元素分类",
+        "readable": true,
+        "writeable": true,
+        "type": 3,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "前3秒钩子",
+          "痛点共鸣金句",
+          "卖点视觉证明(S级镜头)",
+          "高转化CTA",
+          "可套用句式模板",
+          "骨架结构套路"
+        ]
+      },
+      {
+        "id": "fld18fZvFF",
+        "name": "原片双语原句或镜头拆解",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldQfVLfWT",
+        "name": "长期复用模板与拍法",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldFJ4QKTH",
+        "name": "参考画面截图",
+        "readable": true,
+        "writeable": false,
+        "type": 17,
+        "bizType": "Attachment"
+      },
+      {
+        "id": "fldF1eV5xj",
+        "name": "方法论套路标签",
+        "readable": true,
+        "writeable": true,
+        "type": 3,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "身份推荐",
+          "直击人群",
+          "直陈痛点",
+          "直陈效果",
+          "提出疑问",
+          "引发好奇",
+          "正话反说(反常识)",
+          "塑造情绪",
+          "价格利益",
+          "动作演示视觉化",
+          "对比实验视觉化",
+          "场景强化"
+        ]
+      },
+      {
+        "id": "fldr9xdp9Q",
+        "name": "来源竞品视频",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldMEAAl8L",
+        "name": "已应用脚本",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldGWJhIcb",
+        "name": "为什么爆（骨肉皮/4T依据）",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldSt4id7e",
+        "name": "爆点名称",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldfdEEbD8",
+        "name": "适用人群与痛点",
+        "readable": true,
+        "writeable": true,
+        "type": 4,
+        "bizType": "MultiSelect",
+        "enumValues": [
+          "久站护士/服务业",
+          "宽脚/脚趾挤压",
+          "半码选码纠结",
+          "嫌赤足鞋丑(水鞋/幼儿鞋)",
+          "日常跑腿通勤",
+          "旅行暴走",
+          "足弓支撑关注",
+          "通用痛点/刚需人群",
+          "送礼/代买场景",
+          "颜值/外观顾虑",
+          "尺码/规格纠结",
+          "耐用/材质疑虑",
+          "性价比/促销触发",
+          "高阶对比测评"
+        ]
+      }
+    ]
+  },
+  "createdAt": 1795849642108,
+  "updatedAt": 1795849642108,
+  "createdBy": 7554577860947132420
+}

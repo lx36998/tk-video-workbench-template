@@ -1,0 +1,6 @@
+{
+  "stack": "nestjs-react-fullstack",
+  "version": "0.1.75",
+  "archType": 1,
+  "app_id": "YOUR_MIAODA_APP_ID"
+}

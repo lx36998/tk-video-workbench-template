@@ -1,0 +1,102 @@
+{
+  "id": "tk_bitable_07_ai_videos",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.34",
+  "name": "07 AI生视频成品库",
+  "description": "实时读写飞书多维表格《07 AI生视频成品库》（记录逐镜计划、报价估算、试片与成片下载、发布复盘）",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "YOUR_FEISHU_BASE_TOKEN",
+    "tableID": "tbl70qHx5KHicgia",
+    "fields": [
+      {
+        "id": "fldhXcH1q2",
+        "name": "任务编号与名称",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldEDZtWXj",
+        "name": "来源仿写脚本",
+        "readable": true,
+        "writeable": true,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldp7vMWOx",
+        "name": "对标原爆款",
+        "readable": true,
+        "writeable": true,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldA4o2DVN",
+        "name": "产品款(SPU)",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldKfK1mp5",
+        "name": "使用模型与分辨率",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld1WwgEIT",
+        "name": "任务状态",
+        "readable": true,
+        "writeable": true,
+        "type": 3,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "📝分镜待审",
+          "🎬试片中",
+          "🎥余镜生成中",
+          "✅已出片",
+          "❌失败"
+        ]
+      },
+      {
+        "id": "fld1kYuRfP",
+        "name": "预估花费(元)",
+        "readable": true,
+        "writeable": true,
+        "type": 2,
+        "bizType": "Number"
+      },
+      {
+        "id": "fldJRJyNxZ",
+        "name": "逐镜计划与Prompt",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldux74LIT",
+        "name": "成品/试片预览与下载",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldiIET5p0",
+        "name": "发布链接与第2天复盘",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      }
+    ]
+  }
+}

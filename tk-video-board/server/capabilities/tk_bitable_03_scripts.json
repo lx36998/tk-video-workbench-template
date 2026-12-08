@@ -1,0 +1,114 @@
+{
+  "id": "tk_bitable_03_scripts",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.34",
+  "name": "03 仿写拍摄脚本库",
+  "description": "实时读取飞书多维表格《03 仿写拍摄脚本库》数据",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "YOUR_FEISHU_BASE_TOKEN",
+    "tableID": "tbl9GLUT2kYtgF6V",
+    "fields": [
+      {
+        "id": "fldZ0MqvZu",
+        "name": "场地机位与道具清单",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldHqCINdl",
+        "name": "骨架6段完整分镜脚本",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld1hfZx4a",
+        "name": "拍摄难度与出镜",
+        "readable": true,
+        "writeable": true,
+        "type": 3,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "🟢入门（不露脸·单人手机可拍）",
+          "🟡常规（真人出镜口播）",
+          "🟠进阶（多场景/道具对比实测）"
+        ]
+      },
+      {
+        "id": "fldcgh8XGh",
+        "name": "复用的爆点元素",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fld3eQJBuB",
+        "name": "首帧花字与发布简介话题",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldCW6Ze3Y",
+        "name": "来源竞品视频",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldIn0nUrv",
+        "name": "分发与执行记录",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldUlsjVW6",
+        "name": "脚本编号与标题",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld1cajwxY",
+        "name": "版本切口类型",
+        "readable": true,
+        "writeable": true,
+        "type": 3,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "①结构平移版",
+          "②痛点放大·真人口播版",
+          "③结果前置·前后对比版",
+          "④不露脸POV版",
+          "⑤反常识纠错版",
+          "⑥数字与实物实测版",
+          "⑦高赞评论答疑版",
+          "⑧多场景快切版",
+          "⑨沉浸式开箱上脚版"
+        ]
+      },
+      {
+        "id": "fldb5mXRe3",
+        "name": "本版策略（保爆点+修不足）",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      }
+    ]
+  },
+  "createdAt": 1795849642108,
+  "updatedAt": 1795849642108,
+  "createdBy": 7554577860947132420
+}

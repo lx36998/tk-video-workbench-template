@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "skills": [],
+  "community": [
+    {
+      "id": "auth-guide",
+      "digest": "6e159791fcc1ddce51d03067bdaa97c1ad7e8bbe1ea1f07f6e4364f3c9442660"
+    },
+    {
+      "id": "comments-guide",
+      "digest": "e64ba98d6cf07086012f895440fec8ec5864ab612b9266cb362aa49688adfe08"
+    },
+    {
+      "id": "map-guide",
+      "digest": "ae779515a00f44fad50cf850b9585adda540af8894521708484532b709793606"
+    },
+    {
+      "id": "mcp-guide",
+      "digest": "0355557a38838b032b1a7e80fadf544f858808d76d4c4946d2df8b09974de9fe"
+    },
+    {
+      "id": "server-contacts-contract",
+      "digest": "d1b57cdbc1bc74330c203d5b3907eed221efe25309b010d93533f15817920d9b"
+    },
+    {
+      "id": "trigger-guide",
+      "digest": "a579c452a76f7ffe1ed7657618fdf7db0a82464ebc30592d1a5eabb64e75df6e"
+    },
+    {
+      "id": "user-identity",
+      "digest": "436bc0cefad9e7c4c34d96158f95e6beab2b4d7a9f6d8156a26e24ec119fa634"
+    },
+    {
+      "id": "client-builtins-user-service",
+      "digest": "52ea106e3209849580b733adc77d46fd91d45a68160ae423fd342621980fc90a"
+    },
+    {
+      "id": "code-fix",
+      "digest": "a75f04b74d6973cfb2ffc5a5d0ce9af7d0b4ce558aea57238f0752f538c518f5"
+    },
+    {
+      "id": "coding-guide",
+      "digest": "1b925fcac72ac886d9c851e10860315fec4871232e8eda09bcf063f5e5accbe6"
+    },
+    {
+      "id": "openapi-guide",
+      "digest": "79f6b501ed094c386b86701c1c23e514ea1fe4608d995c72c3b9aeaefd5cade2"
+    },
+    {
+      "id": "plugin-guide",
+      "digest": "1d0a4283036137edb889a27aecbbd4326e109e6739ab3bf7f287d0e019e386bc"
+    }
+  ],
+  "local": []
+}

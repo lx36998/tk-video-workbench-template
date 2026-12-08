@@ -1,0 +1,210 @@
+{
+  "id": "tk_bitable_01_videos",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.34",
+  "name": "01 竞品爆款拆解表",
+  "description": "实时读取飞书多维表格《01 竞品爆款拆解表》数据",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "YOUR_FEISHU_BASE_TOKEN",
+    "tableID": "tblQMXXp3xjYSTSU",
+    "fields": [
+      {
+        "id": "fld0wvppmG",
+        "name": "发布日期",
+        "readable": true,
+        "writeable": true,
+        "type": 5,
+        "bizType": "DateTime"
+      },
+      {
+        "id": "fldbqX9TgC",
+        "name": "受众画像洞察（评论与账号）",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldxVN9dPB",
+        "name": "原片关键帧截图",
+        "readable": true,
+        "writeable": false,
+        "type": 17,
+        "bizType": "Attachment"
+      },
+      {
+        "id": "fldB30ITcm",
+        "name": "骨架6段拆解（优势与不足诊断）",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld5kOsd5G",
+        "name": "裂变的仿写脚本",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldNm9LJTd",
+        "name": "已拍成片数据",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldL5uqVH9",
+        "name": "播放量+互动量+互动率",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldtZfkDpo",
+        "name": "评论区高价值原声摘录",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld7hu3CsS",
+        "name": "沉淀的爆点元素",
+        "readable": true,
+        "writeable": false,
+        "type": 21,
+        "bizType": "DuplexLink"
+      },
+      {
+        "id": "fldwGaxFTq",
+        "name": "痛点/痒点/爽点转化洞察（VOC）",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "flde56JEPu",
+        "name": "核心痛点多维裂变（5维10写法）",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld6eO5emD",
+        "name": "原片链接",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld6trb8zh",
+        "name": "核心不足与必改清单（评论洞察）",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld4jtnCcI",
+        "name": "拍摄形式与开头类型",
+        "readable": true,
+        "writeable": true,
+        "type": 4,
+        "bizType": "MultiSelect",
+        "enumValues": [
+          "达人测评",
+          "素人口播",
+          "不露脸POV",
+          "情景种草",
+          "产品展款",
+          "身份推荐",
+          "直击人群",
+          "直陈痛点",
+          "直陈效果",
+          "提出疑问",
+          "引发好奇",
+          "正话反说",
+          "塑造情绪"
+        ]
+      },
+      {
+        "id": "fldPU3rDxl",
+        "name": "视频编号与标题",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "flda9hVHrZ",
+        "name": "互动数据与借鉴策略",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldGIxHxlO",
+        "name": "为什么能爆（骨肉皮×4T总评）",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldsgpeybW",
+        "name": "产品品类",
+        "readable": true,
+        "writeable": true,
+        "type": 3,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "赤足鞋",
+          "厨师鞋",
+          "勃肯鞋",
+          "冬季雪地靴",
+          "夏季拖鞋",
+          "人字拖",
+          "其他/跨品类"
+        ]
+      },
+      {
+        "id": "fldy8Gvlb0",
+        "name": "产品款(SPU)",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldvYwZ6oM",
+        "name": "拆解归档状态",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldWUJgLYZ",
+        "name": "原片封面链接",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      }
+    ]
+  },
+  "createdAt": 1795849642108,
+  "updatedAt": 1796207500000,
+  "createdBy": 7554577860947132420
+}

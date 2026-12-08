@@ -1,0 +1,51 @@
+{
+  "version": "2.0",
+  "updated_at": "2026-12-08",
+  "production_team": {
+    "locations": {
+      "primary": "公司实景样板间（可自由软装布景，一景拍全片）",
+      "secondary": "商场外景（地面平整、现代感强、避开明显中文招牌与人群）"
+    },
+    "talent_and_device": {
+      "talent": "中国人不露脸的手模、脚模（全程不露正脸，避免欧美达人露脸口播脚本；若原片强真人口播，自动转译为手脚实操/评图贴纸/俯拍演示 + 旁白）",
+      "voiceover": "国际版 CapCut AI 配音（美式自然口语语调，每镜英文口播 ≤12 词、短句易断句）",
+      "camera": "手机拍摄（配普通手机支架/落地架，严禁复杂专业影视器材与晦涩摄影黑话）"
+    },
+    "editing_and_audio": {
+      "editor": "国际版 CapCut",
+      "bgm_policy": "必须使用商用可用的无版权音乐（TikTok Commercial Music Library / CapCut Commercial-Safe 免版权曲库，便于直接投流 Spark Ads 不侵权不限流）"
+    }
+  },
+  "core_products": [
+    {
+      "sku_tier": "$20 性价比基础款赤足鞋",
+      "price_usd": 20,
+      "positioning": "低试错门槛、高性价比日常通勤/跑腿/居家出门赤足鞋，主攻价格敏感、初次尝试宽楦薄底不想花大钱的人群",
+      "best_pain_triggers": [
+        "价格顾虑/试错成本高",
+        "日常买菜遛狗跑腿轻出行",
+        "宽脚挤脚想先买双便宜的试试看",
+        "久穿闷热厚重想换轻便一脚蹬"
+      ]
+    },
+    {
+      "sku_tier": "$35 大牌德训改良款赤足鞋",
+      "price_usd": 35,
+      "positioning": "参考大牌复古德训鞋外观做的赤足改良版，兼具高颜值百搭外观与赤足宽楦/薄底舒适体验，专治嫌赤足鞋丑的核心顾虑",
+      "best_pain_triggers": [
+        "嫌赤足鞋丑/像水鞋/像游泳鞋/像幼儿鞋穿不出门",
+        "既要通勤百搭穿搭颜值又要脚趾不挤",
+        "对比传统窄头板鞋/运动鞋的前掌压迫",
+        "愿为颜值与质感多付一点预算的升级买家"
+      ]
+    }
+  ],
+  "dynamic_script_policy": {
+    "min_scripts": 3,
+    "max_scripts": 9,
+    "stop_on_exhaustion": true,
+    "storyboard_columns": 5,
+    "beginner_friendly_shooting_language": true,
+    "whole_script_single_set_design": true
+  }
+}

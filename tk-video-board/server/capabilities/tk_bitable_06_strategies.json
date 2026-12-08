@@ -1,0 +1,107 @@
+{
+  "id": "tk_bitable_06_strategies",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.34",
+  "name": "06 同款爆款汇总策略与达人Brief库",
+  "description": "实时读写飞书多维表格《06 同款爆款汇总策略与达人Brief库》，存储多条同款视频与外部多渠道评论（直接填入/表格上传）汇总洞察、25-35条单品裂变总库与对外达人拍片 Brief",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "YOUR_FEISHU_BASE_TOKEN",
+    "tableID": "tblqY0LH1m24Pfw5",
+    "fields": [
+      {
+        "id": "fldTZd0QgM",
+        "name": "策略名称",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldiiJgryH",
+        "name": "产品品类",
+        "readable": true,
+        "writeable": true,
+        "type": 3,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "赤足鞋",
+          "厨师鞋",
+          "勃肯鞋",
+          "冬季雪地靴",
+          "夏季拖鞋",
+          "人字拖",
+          "其他/跨品类"
+        ]
+      },
+      {
+        "id": "fldXKDN31u",
+        "name": "产品款(SPU)",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldEaGAss0",
+        "name": "关联竞品视频编号",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldqdPrfhC",
+        "name": "外部信源摘要(S2/S3/S4)",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fld7ushLm2",
+        "name": "跨源洞察与冲突对账",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldLfHtAdC",
+        "name": "P0必改卡单汇总",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldhurq7uJ",
+        "name": "单品裂变总库(25-35条)",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldQCLrLtR",
+        "name": "对外达人Brief与禁词卡",
+        "readable": true,
+        "writeable": true,
+        "type": 1,
+        "bizType": "Text"
+      },
+      {
+        "id": "fldBA8xHJ3",
+        "name": "更新日期",
+        "readable": true,
+        "writeable": true,
+        "type": 5,
+        "bizType": "DateTime"
+      }
+    ]
+  },
+  "createdAt": 1796207500000,
+  "updatedAt": 1796207500000,
+  "createdBy": 7554577860947132420
+}

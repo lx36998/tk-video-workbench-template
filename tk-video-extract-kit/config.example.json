@@ -1,0 +1,30 @@
+{
+  "base_token": "YOUR_FEISHU_BASE_TOKEN",
+  "tables": {
+    "videos": "YOUR_TABLE_01_ID",
+    "assets": "YOUR_TABLE_02_ID",
+    "scripts": "YOUR_TABLE_03_ID",
+    "tasks": "YOUR_TABLE_04_ID",
+    "strategies": "YOUR_TABLE_06_ID",
+    "ai_videos": "YOUR_TABLE_07_ID"
+  },
+  "urls": {
+    "miaoda_board": "https://your-tenant.feishuapp.com/app/your_app_id",
+    "base_url": "https://your-tenant.feishu.cn/base/YOUR_FEISHU_BASE_TOKEN"
+  },
+  "banned_words": [
+    "cure",
+    "cures",
+    "cured",
+    "treat",
+    "treats",
+    "heal",
+    "heals",
+    "miracle",
+    "painfree",
+    "pain-free",
+    "deforming",
+    "deform",
+    "100%"
+  ]
+}
